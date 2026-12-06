@@ -1,2 +1,2 @@
 # N1lsDschrvr.github.io
-Content for static GitHub Pages
+Static GitHub Pages
